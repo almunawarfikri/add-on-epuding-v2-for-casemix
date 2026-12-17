@@ -1,0 +1,6 @@
+# Repo publik ini HANYA memuat userscript ter-obfuscate + README.
+# Sumber asli, tooling, dan server uji TIDAK di-push.
+/*
+!.gitignore
+!README.md
+!add-on-epuding-v2-for-casemix.user.js
