@@ -18,7 +18,7 @@ perawat dinotifikasi pesan dari Casemix, Casemix dinotifikasi pesan dari perawat
 - 💬 **Pop-up KMKB Connect langsung di halaman**: klik notifikasi → thread terbuka, baca & balas (Ctrl+Enter), buka topic / chat bebas baru.
 - 🕘 **Riwayat** pesan masuk yang sudah dibaca (tombol di samping *Cek sekarang*).
 - 🪟 Notifikasi desktop (opsional). Banyak tab SmartPlus terbuka? Hanya satu tab yang berbunyi.
-- 🩺 **Riwayat Penyakit / Resume Sementara** (dari Casemix Workspace): tombol **🩺 Riwayat** di kolom Diagnosa Dashboard dan di kepala pop-up chat — subjektif, objektif & TTV, lab, radiologi, echo, laporan operasi, tindakan & penunjang dari rincian invoice, obat, CPPT dokter, navigasi ◀ ▶ antar pasien, Copy Ringkasan.
+- 🩺 **Riwayat Penyakit / Resume Sementara** (dari Casemix Workspace): tombol **🩺 Riwayat** di kolom Diagnosa (Dashboard & Workspace KMKB) dan di kepala pop-up chat — subjektif, objektif & TTV, lab, radiologi, echo, laporan operasi, tindakan & penunjang dari rincian invoice, obat, CPPT dokter, navigasi ◀ ▶ antar pasien, Copy Ringkasan.
 - 📝 **Usulan Diagnosa → thread Coding Final** langsung dari modal Riwayat.
 - 📋 **Template Diagnosa & Syarat Koding**: tombol di pop-up chat add-on dan pop-up KMKB Connect bawaan — pilih diagnosa, teks tersisip ke kolom pesan (tidak terkirim otomatis). Kelola daftar (⚙️), impor/ekspor CSV, atur format pesan.
 - ☁️ **Sinkron Bersama (Google Sheets)**: template, mapping obat/alkes & usulan coding final — memakai URL Apps Script yang sama dengan Casemix Workspace.
